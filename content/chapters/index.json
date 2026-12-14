@@ -70,6 +70,13 @@
       "title": "Production Server Setup & Deployment Architecture",
       "summary": "จัดวางส่วนประกอบของระบบ Production ให้ทำงานร่วมกัน และวางแผน Deploy, Rollback กับการสำรองข้อมูล",
       "status": "ready"
+    },
+    {
+      "id": "11",
+      "slug": "11",
+      "title": "คำถามที่พบบ่อยสำหรับ Full Stack Developer",
+      "summary": "ทบทวนแนวคิดสำคัญของ Full Stack ผ่านคำถามและคำตอบสั้น ๆ ครอบคลุม Frontend, Backend, ฐานข้อมูล และ Production",
+      "status": "ready"
     }
   ]
 }
